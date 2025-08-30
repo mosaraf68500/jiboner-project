@@ -41,7 +41,7 @@ const AboutMore = () => {
       <div className="mt-8 p-4 bg-gray-100">
         <h2 className="text-2xl font-semibold mt-10 text-center text-red-500">Our Hospital</h2>
         <p className="p-16 text-justify">
-          Our state-of-the-art facility, Rescue Hospital, is dedicated to
+          Our state-of-the-art facility,MediHome Hospital, is dedicated to
           providing exceptional healthcare services. Our commitment extends
           across various medical disciplines, ensuring that our patients receive
           comprehensive and personalized care. Our team comprises skilled

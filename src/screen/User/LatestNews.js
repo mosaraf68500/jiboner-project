@@ -8,15 +8,15 @@ const LatestNews = () => {
   const initialNews = [
     {
       id: 1,
-      title: 'Rescue Hospital Unveils Advanced Medical Wing for Enhanced Patient Care',
-      content: 'In a significant stride toward excellence, Rescue Hospital proudly introduces its new medical wing designed to elevate patient care standards. The state-of-the-art facility incorporates cutting-edge technology, spacious patient rooms, and advanced medical equipment. This expansion reaffirms our commitment to providing top-notch healthcare services, ensuring the well-being of our community.',
+      title: ' MediHome Hospital Unveils Advanced Medical Wing for Enhanced Patient Care',
+      content: 'In a significant stride toward excellence, MediHome Hospital proudly introduces its new medical wing designed to elevate patient care standards. The state-of-the-art facility incorporates cutting-edge technology, spacious patient rooms, and advanced medical equipment. This expansion reaffirms our commitment to providing top-notch healthcare services, ensuring the well-being of our community.',
       date: 'September 5, 2023',
       image: i4,
     },
     {
       id: 2,
-      title: 'Pioneering Research Initiatives at Rescue Hospital',
-      content: 'Rescue Hospital embarks on groundbreaking research initiatives aimed at advancing medical knowledge and improving patient outcomes. Our dedicated team of researchers and healthcare professionals collaborates on innovative studies, exploring new treatments, and contributing to the global healthcare landscape. Stay tuned for updates on our transformative research endeavors.',
+      title: 'Pioneering Research Initiatives at MediHome Hospital',
+      content: 'MediHome Hospital embarks on groundbreaking research initiatives aimed at advancing medical knowledge and improving patient outcomes. Our dedicated team of researchers and healthcare professionals collaborates on innovative studies, exploring new treatments, and contributing to the global healthcare landscape. Stay tuned for updates on our transformative research endeavors.',
       date: 'September 12, 2023',
       image: i5,
     },

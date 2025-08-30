@@ -16,12 +16,12 @@ const MainView = () => {
             lg:items-start lg:max-w-none max-w-3xl mx-auto lg:mx-0 lg:flex-1 lg:w-1/2"
           >
             <h1
-              className="text-3xl leading-tight sm:text-4xl md:text-5xl xl:text-6xl
+              className="text-2xl leading-tight sm:text-3xl md:text-4xl xl:text-5xl
             font-bold text-gray-900"
             >
               Caring Person{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-br from-indigo-600 from-20% via-blue-600 via-30% to-green-600">
-                Rescue{" "}
+                MediHome <br />
               </span>
               Your All Illness.
             </h1>

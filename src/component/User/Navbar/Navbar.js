@@ -24,7 +24,7 @@ const Navbar = () => {
               alt=""
             />
             <Link to="/" className="text-white font-semibold text-xl">
-              Rescue Hospital
+              MediHome 
             </Link>
           </div>
           <div className="hidden md:flex space-x-4">
